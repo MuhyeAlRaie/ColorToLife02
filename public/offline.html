@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vortigate - Offline</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #FFF8F0;
+      color: #3E2723;
+      text-align: center;
+    }
+    .card {
+      padding: 2rem;
+      max-width: 420px;
+    }
+    h1 { font-size: 1.5rem; margin: 0 0 0.75rem; }
+    p { color: #6D4C41; line-height: 1.6; }
+    button {
+      margin-top: 1.25rem;
+      padding: 0.8rem 1.6rem;
+      font-size: 1rem;
+      border: 0;
+      border-radius: 999px;
+      background: #F4511E;
+      color: #fff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>You are offline</h1>
+    <p>
+      Cached pages and downloaded worksheets still work while offline.
+      Camera scanning, AR and games need an internet connection the first
+      time they are used.
+    </p>
+    <button onclick="window.location.reload()">Try again</button>
+  </div>
+</body>
+</html>
